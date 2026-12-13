@@ -54,7 +54,7 @@ public class Project {
     private String gitHubUrl;
 
     @ElementCollection(fetch = FetchType.LAZY)
-    @CollectionTable(name = "project_members")
+    @CollectionTable(name = "project_legacy_member_ids")
     private List<Long> memberIds;
 
     @PrePersist
